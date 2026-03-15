@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\Dell\\anaconda3\\python.exe",
+    "python.analysis.extraPaths": [
+        "C:\\Users\\Dell\\anaconda3\\Lib\\site-packages",
+        "c:\\Users\\Dell\\.gemini\\antigravity\\scratch\\student-admission-system\\ai-engine"
+    ]
+}
